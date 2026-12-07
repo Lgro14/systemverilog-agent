@@ -1,0 +1,43 @@
+module name: sync_fifo
+inputs: clk, rst_n, wr_en_i, din_i [7:0], rd_en_i
+outputs: dout_o [7:0], full_o, empty_o, wr_ok, rd_ok
+time elapsed: 21.7s
+tokens in: 11187, tokens out: 444, rounds: 12
+
+module name: complex_data_processor
+inputs: clk, rst_n, en_i, reset_pulse_i, data_in_i [31:0], control_cmd_i [7:0], config_reg_i [15:0], debug_trace_i [63:0], sync_signal_i, debug_mode_en_i, clock_divider_ctrl_i [7:0], config_data_in_i [31:0], status_reg_i [31:0]
+outputs: status_out_o [15:0], result_data_o [63:0], error_flag_o, ready_o, valid_o, interrupt_req_o, ack_n_o, busy_o, data_ready_o, config_valid_o, reset_complete_o, output_data_o [127:0], config_data_out_o [31:0], status_reg_o [31:0]
+inouts: data_out_i [31:0], config_update_i [15:0], debug_log_i [127:0]
+time elapsed: 117.2s
+tokens in: 92102, tokens out: 1320, rounds: 32
+
+module name: my_module
+inputs: zack, xavi [1:0], vivi [4:0], toby [12:0]
+outputs: yara, walt [2:0], uila [7:0]
+time elapsed: 16.3s
+tokens in: 6940, tokens out: 323, rounds: 9
+
+module name: div_32bit
+inputs: a [31:0], b [31:0]
+outputs: result [31:0]
+time elapsed: 7.9s
+tokens in: 645, tokens out: 177, rounds: 3
+
+module name: mul_32bit
+inputs: a [31:0], b [31:0]
+outputs: result [31:0]
+time elapsed: 7.9s
+tokens in: 645, tokens out: 177, rounds: 3
+
+module name: sub_32bit
+inputs: a [31:0], b [31:0]
+outputs: result [31:0]
+time elapsed: 7.9s
+tokens in: 645, tokens out: 177, rounds: 3
+
+module name: add_32bit
+inputs: a [31:0], b [31:0]
+outputs: result [31:0]
+time elapsed: 7.9s
+tokens in: 645, tokens out: 177, rounds: 3
+

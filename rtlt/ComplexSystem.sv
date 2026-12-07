@@ -1,0 +1,41 @@
+`timescale 1ns/1ps
+
+module ComplexSystem (
+    input logic [31:0] data_in,
+    input logic [7:0] control_in,
+    input logic clk_in,
+    input logic rst_n,
+    output logic [31:0] data_out,
+    output logic [15:0] status_out,
+    input logic [63:0] debug_in,
+    output logic error_out,
+    input logic [31:0] config_in,
+    input logic interrupt_in,
+    output logic interrupt_out,
+    input logic sync_in,
+    output logic sync_out,
+    input logic [15:0] temp_in,
+    output logic [15:0] temp_out,
+    input logic [7:0] power_in,
+    output logic [7:0] power_out,
+    input logic [31:0] bus_addr,
+    input logic [31:0] bus_data,
+    output logic bus_ack,
+    output logic bus_err,
+    output logic [127:0] debug_out,
+    input logic [63:0] trace_in,
+    output logic [63:0] trace_out,
+    input logic [31:0] log_in,
+    output logic [31:0] log_out,
+    input logic alert_in,
+    output logic alert_out,
+    input logic reset_in,
+    output logic reset_out,
+    output logic [31:0] config_out,
+    input logic [7:0] debug_ctrl,
+    input logic [15:0] monitor_in,
+    output logic [15:0] monitor_out,
+    output logic [31:0] status_reg
+);
+
+endmodule : ComplexSystem
